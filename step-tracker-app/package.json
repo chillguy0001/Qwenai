@@ -1,0 +1,27 @@
+{
+  "name": "step-tracker-app",
+  "version": "1.0.0",
+  "description": "Cross-platform step tracking app for Android, iOS, and Web",
+  "private": true,
+  "workspaces": [
+    "mobile",
+    "web"
+  ],
+  "scripts": {
+    "mobile:android": "cd mobile && npx react-native run-android",
+    "mobile:ios": "cd mobile && npx react-native run-ios",
+    "web:start": "cd web && npm start",
+    "web:build": "cd web && npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "step-tracker",
+    "fitness",
+    "react-native",
+    "react",
+    "cross-platform"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
